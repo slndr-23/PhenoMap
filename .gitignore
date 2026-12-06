@@ -1,0 +1,10 @@
+node_modules
+dist
+dev-dist
+/desktop/out/
+coverage
+*.local
+.DS_Store
+*.jks
+*.keystore
+keystore.properties

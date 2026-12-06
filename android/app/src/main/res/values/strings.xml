@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">PhenoMap</string>
+    <string name="title_activity_main">PhenoMap</string>
+    <string name="package_name">com.slndrstudio.phenomap</string>
+    <string name="custom_url_scheme">com.slndrstudio.phenomap</string>
+</resources>

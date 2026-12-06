@@ -1,0 +1,32 @@
+{
+  "name": "phenomap-desktop",
+  "productName": "PhenoMap",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Seguimiento fenológico de plantas",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "package": "electron-builder --win nsis --x64 --publish never"
+  },
+  "devDependencies": {
+    "electron": "45.6.1",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "com.slndrstudio.phenomap.desktop",
+    "artifactName": "PhenoMap-${version}-Windows-${arch}-Setup.${ext}",
+    "directories": {
+      "output": "out"
+    },
+    "files": ["main.cjs", "dist/**"],
+    "win": {
+      "icon": "dist/icon-512.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "selectPerMachineByDefault": false
+    }
+  }
+}
