@@ -18,6 +18,10 @@ El proyecto se construyó de forma iterativa: planteaba las necesidades, revisab
 - Funciona **sin conexión** después de la primera carga (Service Worker con precaché de todos los recursos, incluidos los exportadores).
 - ⚠️ Los datos **pueden perderse** si se borran los datos del navegador, se desinstala la aplicación o se pierde el dispositivo. Desde Ajustes se puede exportar una copia `.phenomap` con todos los proyectos, mediciones y fotografías, e importarla en otro dispositivo. Excel/PDF siguen siendo reportes de consulta.
 
+## Descargas de la versión 0.1.0
+
+Los instaladores para Android y Windows están disponibles en [Releases](https://github.com/slndr-23/PhenoMap/releases/tag/v0.1.0). Son los archivos de la release del repositorio anterior; la etiqueta de este repositorio contiene una copia posterior del código y no se ha verificado que corresponda exactamente al código utilizado para compilar ambos instaladores. El instalador de Windows no tiene firma digital y el sistema puede mostrar un aviso al ejecutarlo.
+
 ## Requisitos
 
 - Node.js 22 o superior y npm.
@@ -25,7 +29,7 @@ El proyecto se construyó de forma iterativa: planteaba las necesidades, revisab
 
 ## Instalación y ejecución
 
-Ejecuta estos comandos directamente desde la raíz del repositorio: `C:\Repositorio-PhenoMap`.
+Ejecuta estos comandos desde la carpeta raíz de tu copia del repositorio.
 
 ```bash
 npm install
@@ -54,7 +58,7 @@ npm run android:apk:debug  # genera una APK de prueba si el SDK y JDK están ins
 
 La APK de prueba queda en `android/app/build/outputs/apk/debug/app-debug.apk`. Las exportaciones Excel, PDF y `.phenomap` usan el menú nativo de Android para guardar o compartir el archivo.
 
-También se incluye una acción manual de GitHub llamada **Android APK de prueba**. Al ejecutarla desde la pestaña Actions, compila y deja el APK como artefacto privado de esa ejecución. Esto todavía no crea una entrada en Releases. Para una publicación oficial se configurará después una firma permanente y protegida.
+También se incluye una acción manual de GitHub llamada **Android APK de prueba**. Al ejecutarla desde la pestaña Actions, compila y deja el APK como artefacto de esa ejecución; no publica automáticamente una nueva release. La distribución de versiones futuras requiere gestionar una firma permanente y protegida.
 
 ## Aplicación para Windows
 
